@@ -1,0 +1,22 @@
+name: dollar_vault
+description: خزنة الدولار - Dollar Serial Vault
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  image_picker: ^1.1.2
+  google_mlkit_text_recognition: ^0.15.0
+  share_plus: ^10.1.4
+  shared_preferences: ^2.3.2
+  crypto: ^3.0.5
+
+flutter:
+  uses-material-design: true
